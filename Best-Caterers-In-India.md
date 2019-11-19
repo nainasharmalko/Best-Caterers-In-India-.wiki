@@ -2,7 +2,7 @@
 
 Whether the gathering is small or big, without luscious food, it lacks the vibrancy. Occasions become more happening and delightful if the food served in them is palatable. With the flavors of taste and distinct style of food presentation, MK Caterers provides exemplary catering services, serving tempting and lavish food in celebrations.  
 
-## ## **UNFOLDING THE COMPANY’S INSIGHTS
+ ## UNFOLDING THE COMPANY’S INSIGHTS
 
 MK Caterers, [best caterers in India](http://mkcaterers.com/), are full-fledged catering service providers, who keep introducing fresh and new vegetarian menu ideas to accomplish the needs of its diverse range of customers. The company occupies a pivotal stature of being one of the most popular vegetarian catering services in the city of Nawabs. It is also popular for its unique presentation, remarkable taste, and innovative ideas in services. They provide quality food & services with a blend of personal touch at the modest pricing, using high quality of ingredients in the entire process of preparation with their trained and qualified chefs in their team. By offering a special menu for destination weddings after food planning, MK Caterers are expanding their horizons. 
 With the help of a proficient workforce and unique approaches, MK Caterers served Bollywood celebrities such as Legendary Amitabh Bachchan, Abhishek Bachchan and Aishwarya Rai Bacchan in Lucknow. Their incredible multicultural teams of chefs facilitate the firm to serve a large variety of selection, all gourmet and tasty to corporate like Orange Castle (Lucknow’s biggest real estate company), SLMG Beverages and coca-cola Plant, Eiffel and Infra developers Eldeco Green. 
